@@ -1,0 +1,593 @@
+{
+  "dados": "reais: State of Data Brazil, Data Hackers e Bain & Company, CC BY-NC-SA 4.0, commit e8620de865958f99b71108c02e6e6022388a6b00",
+  "evolucao_real_em_reais_de_2025_11": {
+    "Analista de BI | Júnior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 2857.142857142857,
+        "mediana_real": 3470.001785228737,
+        "respostas": 122
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 3057.1428571428573,
+        "mediana_real": 3506.0290755482188,
+        "respostas": 140
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 3000.0,
+        "mediana_real": 3286.568183904404,
+        "respostas": 176
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 3178.5714285714284,
+        "mediana_real": 3320.3940616823293,
+        "respostas": 126
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 3468.75,
+        "mediana_real": 3468.75,
+        "respostas": 57
+      }
+    ],
+    "Analista de BI | Pleno": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 5321.428571428572,
+        "mediana_real": 6462.878324988524,
+        "respostas": 122
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 5620.0,
+        "mediana_real": 6445.195506171352,
+        "respostas": 141
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 5611.764705882353,
+        "mediana_real": 6147.815779303533,
+        "respostas": 199
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 5830.7692307692305,
+        "mediana_real": 6090.928570885545,
+        "respostas": 167
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 6040.0,
+        "mediana_real": 6040.0,
+        "respostas": 81
+      }
+    ],
+    "Analista de BI | Sênior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 9828.571428571428,
+        "mediana_real": 11936.806141186855,
+        "respostas": 92
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 9025.641025641025,
+        "mediana_real": 10350.89341259383,
+        "respostas": 94
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 9090.90909090909,
+        "mediana_real": 9959.297526983042,
+        "respostas": 128
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 9840.0,
+        "mediana_real": 10279.044627805792,
+        "respostas": 102
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 9043.478260869566,
+        "mediana_real": 9043.478260869566,
+        "respostas": 58
+      }
+    ],
+    "Analista de Dados | Júnior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 3576.923076923077,
+        "mediana_real": 4344.175311892131,
+        "respostas": 120
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 3577.5862068965516,
+        "mediana_real": 4102.890132318553,
+        "respostas": 229
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 3556.451612903226,
+        "mediana_real": 3896.173572854415,
+        "respostas": 275
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 3663.636363636364,
+        "mediana_real": 3827.1017969380396,
+        "respostas": 243
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 3571.4285714285716,
+        "mediana_real": 3571.4285714285716,
+        "respostas": 144
+      }
+    ],
+    "Analista de Dados | Pleno": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 6235.294117647059,
+        "mediana_real": 7572.768601881538,
+        "respostas": 104
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 6409.090909090909,
+        "mediana_real": 7350.150164753805,
+        "respostas": 231
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 6081.081081081081,
+        "mediana_real": 6661.96253494136,
+        "respostas": 355
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 6607.142857142857,
+        "mediana_real": 6901.94271248574,
+        "respostas": 387
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 6696.428571428572,
+        "mediana_real": 6696.428571428572,
+        "respostas": 205
+      }
+    ],
+    "Analista de Dados | Sênior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 9000.0,
+        "mediana_real": 10930.505623470523,
+        "respostas": 94
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 10363.636363636364,
+        "mediana_real": 11885.349202580623,
+        "respostas": 171
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 10212.765957446809,
+        "mediana_real": 11188.317221802228,
+        "respostas": 268
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 10857.142857142857,
+        "mediana_real": 11341.570727544136,
+        "respostas": 318
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 10190.47619047619,
+        "mediana_real": 10190.47619047619,
+        "respostas": 180
+      }
+    ],
+    "Cientista de Dados | Júnior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 4093.75,
+        "mediana_real": 4971.86193289805,
+        "respostas": 115
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 4795.918367346939,
+        "mediana_real": 5500.1123681831195,
+        "respostas": 185
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 4529.411764705882,
+        "mediana_real": 4962.0735325615515,
+        "respostas": 163
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 4636.363636363636,
+        "mediana_real": 4843.2305618818855,
+        "respostas": 117
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 5666.666666666667,
+        "mediana_real": 5666.666666666667,
+        "respostas": 65
+      }
+    ],
+    "Cientista de Dados | Pleno": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 7981.481481481482,
+        "mediana_real": 9693.514246328798,
+        "respostas": 151
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 8646.153846153846,
+        "mediana_real": 9915.68539410977,
+        "respostas": 187
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 8454.545454545454,
+        "mediana_real": 9262.14670009423,
+        "respostas": 247
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 8973.451327433628,
+        "mediana_real": 9373.831977655831,
+        "respostas": 227
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 9264.70588235294,
+        "mediana_real": 9264.70588235294,
+        "respostas": 139
+      }
+    ],
+    "Cientista de Dados | Sênior": [
+      {
+        "edicao": "2021",
+        "mediana_nominal": 12714.285714285714,
+        "mediana_real": 15441.50794426788,
+        "respostas": 88
+      },
+      {
+        "edicao": "2022",
+        "mediana_nominal": 13323.529411764706,
+        "mediana_real": 15279.849090933756,
+        "respostas": 177
+      },
+      {
+        "edicao": "2023",
+        "mediana_nominal": 13904.761904761905,
+        "mediana_real": 15232.982693652159,
+        "respostas": 264
+      },
+      {
+        "edicao": "2024-2025",
+        "mediana_nominal": 14511.278195488721,
+        "mediana_real": 15158.747579058298,
+        "respostas": 335
+      },
+      {
+        "edicao": "2025-2026",
+        "mediana_nominal": 14638.297872340425,
+        "mediana_real": 14638.297872340425,
+        "respostas": 144
+      }
+    ]
+  },
+  "projeto": "p8-mercado-de-dados",
+  "recorte": {
+    "edicoes": [
+      "2021",
+      "2022",
+      "2023",
+      "2024-2025",
+      "2025-2026"
+    ],
+    "respostas_na_edicao_atual": 3162,
+    "respostas_no_recorte": 18623
+  },
+  "remoto_por_cargo": {
+    "Analista de BI": 0.3145539906103286,
+    "Analista de Dados": 0.35374149659863946,
+    "Analytics Engineer": 0.5454545454545454,
+    "Cientista de Dados": 0.4976190476190476,
+    "Eng. de ML / IA": 0.6346153846153846,
+    "Engenheiro(a) de Dados": 0.6244019138755981
+  },
+  "remoto_por_edicao": {
+    "2021": 0.5684345594525235,
+    "2022": 0.45778508771929827,
+    "2023": 0.46491789294092556,
+    "2024-2025": 0.458629335562056,
+    "2025-2026": 0.4019607843137255
+  },
+  "salario_por_cargo_e_nivel": [
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 3875.0,
+      "ic_baixo": 3038.3928571428573,
+      "nivel": "Júnior",
+      "publicada": true,
+      "respostas": 57,
+      "valor": 3468.75
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 6629.722222222222,
+      "ic_baixo": 5516.082949308756,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 81,
+      "valor": 6040.0
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 10000.0,
+      "ic_baixo": 7904.761904761905,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 58,
+      "valor": 9043.478260869566
+    },
+    {
+      "cargo": "Analista de BI",
+      "nivel": "Especialista/Staff+",
+      "publicada": false
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de Dados",
+      "ic_alto": 3962.996031746032,
+      "ic_baixo": 3161.2903225806454,
+      "nivel": "Júnior",
+      "publicada": true,
+      "respostas": 144,
+      "valor": 3571.4285714285716
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de Dados",
+      "ic_alto": 7101.756709039548,
+      "ic_baixo": 6224.9872448979595,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 205,
+      "valor": 6696.428571428572
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de Dados",
+      "ic_alto": 10666.666666666666,
+      "ic_baixo": 9727.146464646465,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 180,
+      "valor": 10190.47619047619
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de Dados",
+      "ic_alto": 15100.0,
+      "ic_baixo": 12125.0,
+      "nivel": "Especialista/Staff+",
+      "publicada": true,
+      "respostas": 59,
+      "valor": 13666.666666666666
+    },
+    {
+      "cargo": "Analytics Engineer",
+      "nivel": "Júnior",
+      "publicada": false
+    },
+    {
+      "aberta": false,
+      "cargo": "Analytics Engineer",
+      "ic_alto": 10125.0,
+      "ic_baixo": 7562.5,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 41,
+      "valor": 8714.285714285714
+    },
+    {
+      "aberta": false,
+      "cargo": "Analytics Engineer",
+      "ic_alto": 15294.373401534525,
+      "ic_baixo": 12705.882352941177,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 58,
+      "valor": 14000.0
+    },
+    {
+      "cargo": "Analytics Engineer",
+      "nivel": "Especialista/Staff+",
+      "publicada": false
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 6916.666666666667,
+      "ic_baixo": 4733.333333333333,
+      "nivel": "Júnior",
+      "publicada": true,
+      "respostas": 65,
+      "valor": 5666.666666666667
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 9742.857142857143,
+      "ic_baixo": 8666.666666666666,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 139,
+      "valor": 9264.70588235294
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 15609.98838559814,
+      "ic_baixo": 13809.52380952381,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 144,
+      "valor": 14638.297872340425
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 19428.571428571428,
+      "ic_baixo": 16000.0,
+      "nivel": "Especialista/Staff+",
+      "publicada": true,
+      "respostas": 72,
+      "valor": 17777.777777777777
+    },
+    {
+      "aberta": false,
+      "cargo": "Engenheiro(a) de Dados",
+      "ic_alto": 5000.0,
+      "ic_baixo": 3681.818181818182,
+      "nivel": "Júnior",
+      "publicada": true,
+      "respostas": 51,
+      "valor": 4388.888888888889
+    },
+    {
+      "aberta": false,
+      "cargo": "Engenheiro(a) de Dados",
+      "ic_alto": 9500.0,
+      "ic_baixo": 8185.940803382663,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 110,
+      "valor": 8923.076923076924
+    },
+    {
+      "aberta": false,
+      "cargo": "Engenheiro(a) de Dados",
+      "ic_alto": 15020.408163265307,
+      "ic_baixo": 13359.962264150943,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 184,
+      "valor": 14214.285714285714
+    },
+    {
+      "aberta": false,
+      "cargo": "Engenheiro(a) de Dados",
+      "ic_alto": 20500.0,
+      "ic_baixo": 17555.30303030303,
+      "nivel": "Especialista/Staff+",
+      "publicada": true,
+      "respostas": 73,
+      "valor": 18818.18181818182
+    },
+    {
+      "cargo": "Eng. de ML / IA",
+      "nivel": "Júnior",
+      "publicada": false
+    },
+    {
+      "cargo": "Eng. de ML / IA",
+      "nivel": "Pleno",
+      "publicada": false
+    },
+    {
+      "aberta": false,
+      "cargo": "Eng. de ML / IA",
+      "ic_alto": 21944.444444444445,
+      "ic_baixo": 15399.375,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 41,
+      "valor": 18250.0
+    },
+    {
+      "cargo": "Eng. de ML / IA",
+      "nivel": "Especialista/Staff+",
+      "publicada": false
+    }
+  ],
+  "trilha_de_carreira": [
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 3875.0,
+      "ic_baixo": 3038.3928571428573,
+      "nivel": "Júnior",
+      "publicada": true,
+      "respostas": 57,
+      "valor": 3468.75
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 6629.722222222222,
+      "ic_baixo": 5516.082949308756,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 81,
+      "valor": 6040.0
+    },
+    {
+      "aberta": false,
+      "cargo": "Analista de BI",
+      "ic_alto": 10000.0,
+      "ic_baixo": 7904.761904761905,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 58,
+      "valor": 9043.478260869566
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 9742.857142857143,
+      "ic_baixo": 8666.666666666666,
+      "nivel": "Pleno",
+      "publicada": true,
+      "respostas": 139,
+      "valor": 9264.70588235294
+    },
+    {
+      "aberta": false,
+      "cargo": "Cientista de Dados",
+      "ic_alto": 15609.98838559814,
+      "ic_baixo": 13809.52380952381,
+      "nivel": "Sênior",
+      "publicada": true,
+      "respostas": 144,
+      "valor": 14638.297872340425
+    }
+  ],
+  "uso_de_ia_generativa": {
+    "Analista de BI": 0.9946808510638298,
+    "Analista de Dados": 0.9684601113172542,
+    "Analytics Engineer": 0.991869918699187,
+    "Cientista de Dados": 0.9843342036553525,
+    "Eng. de ML / IA": 1.0,
+    "Engenheiro(a) de Dados": 0.9847328244274809,
+    "todos": 0.979631425800194
+  }
+}
