@@ -27,6 +27,7 @@ from mercado_dados.application.analise import (
     trilha,
 )
 from mercado_dados.infrastructure.fonte import COMMIT, baixar, ler_base, ler_ipca
+from shared.execucao import atual, medir
 from shared.registro import configurar
 from shared.resultados import gravar_resultados
 
@@ -67,12 +68,14 @@ def _celula_json(celula: Celula) -> dict[str, Any]:
 
 
 @app.command("analisar")
+@medir("p8", "analisar")
 def analisar_comando(
     pasta: Annotated[Path, typer.Option()] = PASTA,
     resultados: Annotated[Path, typer.Option()] = Path("resultados/resultados.json"),
 ) -> None:
     """Roda as análises sobre a base baixada e grava os agregados."""
     base = preparar(ler_base(pasta))
+    atual().contar("respondentes", len(base))
     ipca = ler_ipca(pasta)
     celulas = salario_por_cargo_e_nivel(base)
 
