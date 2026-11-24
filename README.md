@@ -143,12 +143,6 @@ uv run pytest p8-mercado-de-dados -m live         # versão fixada de verdade
 | Fonte | só o repositório da fonte, por https; versão diferente não é gravada; arquivo alterado é detectado |
 | Análise | recorte certo; célula pequena suprimida; nenhuma resposta individual no JSON |
 
-## Uso de IA
-
-Este projeto foi estruturado com apoio de ferramentas de IA generativa.
-Modelagem, regras de negócio, revisão do código e conclusões foram revisadas e
-validadas por Camila Pereira Raimundo.
-
 ## Autora
 
 Camila Pereira Raimundo. [LinkedIn](https://www.linkedin.com/in/camila-pereira-raimundo)
