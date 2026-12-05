@@ -1,8 +1,8 @@
-# P8. Mercado de dados no Brasil
+# Mercado de Dados no Brasil
 
-[![CI](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml)
+[![CI](https://github.com/CamilaRaimundo/Mercado-de-Dados/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/Mercado-de-Dados/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p8.vercel.app](https://camila-raimundo-p8.vercel.app).
+Parte do [Portfólio de Ciência de Dados](https://github.com/CamilaRaimundo/Portfolio-Ciencia-de-Dados) de Camila Pereira Raimundo. Site do projeto: [mercado-de-dados.vercel.app](https://mercado-de-dados.vercel.app).
 
 Quanto ganha quem trabalha com dados no Brasil, por cargo e senioridade, e
 como isso mudou de 2021 a 2025/26 descontada a inflação. É também a base do
