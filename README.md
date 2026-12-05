@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p8](https://camila-raimundo.vercel.app/p8).
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p8.vercel.app](https://camila-raimundo-p8.vercel.app).
 
 Quanto ganha quem trabalha com dados no Brasil, por cargo e senioridade, e
 como isso mudou de 2021 a 2025/26 descontada a inflação. É também a base do
