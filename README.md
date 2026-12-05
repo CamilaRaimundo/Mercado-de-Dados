@@ -1,5 +1,9 @@
 # P8. Mercado de dados no Brasil
 
+[![CI](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p8-mercado-de-dados/actions/workflows/ci.yml)
+
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p8](https://camila-raimundo.vercel.app/p8).
+
 Quanto ganha quem trabalha com dados no Brasil, por cargo e senioridade, e
 como isso mudou de 2021 a 2025/26 descontada a inflação. É também a base do
 meu plano de carreira: de analista de BI para cientista de dados.
@@ -121,8 +125,7 @@ senioridade.
 ## Como rodar
 
 ```bash
-uv sync --all-packages --all-groups
-cd p8-mercado-de-dados
+uv sync --all-groups
 
 uv run python -m mercado_dados baixar      # versão fixada, hash conferido
 uv run python -m mercado_dados analisar    # grava resultados/resultados.json
@@ -131,8 +134,8 @@ uv run python -m mercado_dados analisar    # grava resultados/resultados.json
 ## Como testar
 
 ```bash
-uv run pytest p8-mercado-de-dados -m "not live"   # base sintética
-uv run pytest p8-mercado-de-dados -m live         # versão fixada de verdade
+uv run pytest -m "not live"   # base sintética
+uv run pytest -m live         # versão fixada de verdade
 ```
 
 | Grupo | O que prova |
