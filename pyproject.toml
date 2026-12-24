@@ -1,4 +1,4 @@
-# P8: Mercado de dados no Brasil, com o dado aberto do State of Data.
+# Mercado de dados no Brasil, com o dado aberto do State of Data.
 #
 # Salário por cargo e senioridade estimado a partir de faixas, com intervalo
 # por bootstrap e supressão de célula pequena; evolução real corrigida pelo
@@ -9,7 +9,7 @@
 [project]
 name = "mercado-dados"
 version = "1.0.0"
-description = "P8: salário, senioridade e trabalho remoto no mercado de dados brasileiro"
+description = "Salário, senioridade e trabalho remoto no mercado de dados brasileiro"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "shared",
