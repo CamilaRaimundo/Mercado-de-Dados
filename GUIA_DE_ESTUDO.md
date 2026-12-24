@@ -1,4 +1,4 @@
-# Guia de estudo do P8
+# Guia de estudo do Mercado de Dados
 
 Projeto curto em código e cheio de estatística aplicada. Em entrevista, ele
 mostra que você sabe desconfiar do dado antes de fazer o gráfico, e serve de
