@@ -1,7 +1,7 @@
 """Baixa a versão fixada de verdade e confere que ela é a que o projeto espera.
 
 Marcado como `live`: precisa de internet. Roda com
-`uv run pytest -m live p8-mercado-de-dados`.
+`uv run pytest -m live`.
 """
 
 from __future__ import annotations

@@ -15,6 +15,8 @@ meu plano de carreira: de analista de BI para cientista de dados.
 > aqui: o projeto baixa a versão fixada e publica só agregados. IPCA: IBGE,
 > SIDRA tabela 1737, que vem junto da fonte.
 
+![Corrigida pelo IPCA, a mediana ficou parada ou caiu em todos os cargos acompanhados.](docs/resultado.png)
+
 ## Por que este projeto existe
 
 Para decidir a carreira com número, e não com post de rede social. E porque
@@ -91,7 +93,7 @@ Entre quem respondeu a pergunta em 2025/26, **98% usa alguma ferramenta de
 IA generativa** no trabalho. É um público de comunidade de dados, então o
 número vale para essa comunidade, não para o mercado inteiro.
 
-## Cinco decisões que caem em entrevista
+## Cinco decisões do projeto
 
 **1. Mediana de dado agrupado, não média do ponto central.** A faixa do topo
 ("acima de R$ 40.001") não tem centro. A estimativa acha a faixa da pessoa do

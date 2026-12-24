@@ -1,6 +1,6 @@
-"""Linha de comando do P8.
+"""Linha de comando do Mercado de Dados.
 
-p8 baixar      baixa a versão fixada do State of Data e confere o SHA-256
+python -m mercado_dados baixar      baixa a versão fixada do State of Data e confere o SHA-256
 p8 analisar    salário por cargo e nível, evolução real, remoto e IA; grava os resultados
 """
 
@@ -32,7 +32,7 @@ from shared.registro import configurar
 from shared.resultados import gravar_resultados
 
 app = typer.Typer(
-    help="P8: mercado de dados no Brasil (State of Data, Data Hackers).",
+    help="Mercado de dados no Brasil (State of Data, Data Hackers).",
     no_args_is_help=True,
     add_completion=False,
 )
@@ -68,7 +68,7 @@ def _celula_json(celula: Celula) -> dict[str, Any]:
 
 
 @app.command("analisar")
-@medir("p8", "analisar")
+@medir("mercado_dados", "analisar")
 def analisar_comando(
     pasta: Annotated[Path, typer.Option()] = PASTA,
     resultados: Annotated[Path, typer.Option()] = Path("resultados/resultados.json"),
@@ -104,7 +104,7 @@ def analisar_comando(
     }
     gravar_resultados(
         {
-            "projeto": "p8-mercado-de-dados",
+            "projeto": "Mercado-de-Dados",
             "dados": (
                 "reais: State of Data Brazil, Data Hackers e Bain & Company, CC BY-NC-SA 4.0, "
                 f"commit {COMMIT}"
